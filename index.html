@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of D Chinmayi - Computer Science Engineering Student & Developer">
+    <title>D Chinmayi | Portfolio</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap"
+        rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body class="loading-state">
+
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress"></div>
+
+    <!-- Background Canvas -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-outline" id="cursor-outline"></div>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader-content">
+            <h2 class="loader-text">DC</h2>
+            <div class="loader-line"></div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="logo">DC<span class="dot">.</span></a>
+
+            <div class="nav-links">
+                <a href="#about" class="nav-link"><span class="nav-number">01.</span> About</a>
+                <a href="#experience" class="nav-link"><span class="nav-number">02.</span> Experience</a>
+                <a href="#projects" class="nav-link"><span class="nav-number">03.</span> Projects</a>
+                <a href="#contact" class="nav-link"><span class="nav-number">04.</span> Contact</a>
+            </div>
+
+            <div class="menu-toggle">
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu">
+        <a href="#about" class="mobile-link">About</a>
+        <a href="#experience" class="mobile-link">Experience</a>
+        <a href="#projects" class="mobile-link">Projects</a>
+        <a href="#contact" class="mobile-link">Contact</a>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <p class="hero-greeting fade-in-up">Hello, my name is</p>
+                    <h1 class="hero-name fade-in-up delay-1">D Chinmayi.</h1>
+                    <h2 class="hero-subtitle fade-in-up delay-2">I build digital experiences.</h2>
+                    <p class="hero-desc fade-in-up delay-3">
+                        I am a Computer Science Engineering student passionate about crafting accessible, pixel-perfect
+                        user interfaces and robust applications.
+                        From FlutterFlow to Python, I bridge the gap between design and engineering.
+                    </p>
+                    <div class="hero-cta fade-in-up delay-4">
+                        <a href="#projects" class="btn btn-primary">Check out my work</a>
+                        <a href="#contact" class="btn btn-outline">Get in touch</a>
+                    </div>
+                </div>
+                <!-- Abstract visual element can be added here via CSS background or JS canvas -->
+            </div>
+
+            <div class="scroll-indicator">
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-number">01.</span>
+                    <h2 class="section-title">About Me</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>
+                            Hello! I'm Chinmayi, a student at <strong>Presidency University, Bengaluru</strong> (Class
+                            of 2026), pursuing my B.Tech in CSE with a CGPA of <strong>8.64</strong>.
+                        </p>
+                        <p>
+                            My journey is defined by a strong growth mindset. Whether representing my class as a
+                            Representative or leading a development team during my internship, I thrive on
+                            responsibility and collaboration.
+                        </p>
+                        <p>I am continuously strengthening my fundamentals in:</p>
+
+                        <div class="skills-grid">
+                            <div class="skill-category">
+                                <h3>Languages</h3>
+                                <ul class="skill-list">
+                                    <li>Python</li>
+                                    <li>C++</li>
+                                    <li>Core Java</li>
+                                    <li>SQL</li>
+                                    <li>HTML5 & CSS3</li>
+                                </ul>
+                            </div>
+                            <div class="skill-category">
+                                <h3>Tools & Frameworks</h3>
+                                <ul class="skill-list">
+                                    <li>FlutterFlow</li>
+                                    <li>Unity</li>
+                                    <li>Arduino</li>
+                                    <li>Git</li>
+                                    <li>Pandas & Seaborn</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-stats">
+                        <div class="stat-card" data-tilt>
+                            <div class="stat-number">8.6+</div>
+                            <div class="stat-label">CGPA</div>
+                        </div>
+                        <div class="stat-card" data-tilt>
+                            <div class="stat-number">2+</div>
+                            <div class="stat-label">Internships</div>
+                        </div>
+                        <div class="stat-card" data-tilt>
+                            <div class="stat-number">3+</div>
+                            <div class="stat-label">Major Projects</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-image-wrapper">
+                    <div class="profile-container">
+                        <img src="assets/profile.jpg" alt="D Chinmayi" class="profile-img">
+                        <div class="profile-frame"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-number">02.</span>
+                    <h2 class="section-title">Where I've Worked</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="experience-tabs-wrapper">
+                    <div class="experience-tab-list">
+                        <button class="tab-btn active" data-target="megascends">Megascends Infotech</button>
+                        <button class="tab-btn" data-target="untitled">Untitled Needleworks</button>
+                    </div>
+
+                    <div class="experience-panels">
+                        <div class="tab-panel active" id="megascends">
+                            <h3 class="role-title">Developer Intern <span class="company">@ Megascends Infotech</span>
+                            </h3>
+                            <p class="role-date">May 2025 - June 2025</p>
+                            <ul class="role-tasks">
+                                <li>Built a Student ERP system in <strong>FlutterFlow</strong>, achieving a 40%
+                                    reduction in manual administrative work.</li>
+                                <li>Led a diverse team of 4 developers, fostering collaboration and applying software
+                                    development best practices.</li>
+                                <li>Optimized application workflows for better user experience and data handling.</li>
+                            </ul>
+                        </div>
+
+                        <div class="tab-panel" id="untitled">
+                            <h3 class="role-title">Augmented Reality Intern <span class="company">@ Untitled
+                                    Needleworks</span></h3>
+                            <p class="role-date">Mar 2025 - Apr 2025</p>
+                            <ul class="role-tasks">
+                                <li>Focused on improving AR user experiences by automating background removal processes.
+                                </li>
+                                <li>Implemented <strong>API integrations</strong> that significantly enhanced image
+                                    processing accuracy.</li>
+                                <li>Collaborated with the design team to ensure visual consistency in AR outputs.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-number">03.</span>
+                    <h2 class="section-title">Things I've Built</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <!-- Featured Project 1 -->
+                <div class="project-item">
+                    <div class="project-content">
+                        <p class="project-overline">Featured Project</p>
+                        <h3 class="project-title">HearRight - Digital Audiometer</h3>
+                        <div class="project-desc">
+                            <p>An accessible software-based hearing screening application. It enables screening without
+                                specialized hardware using standard consumer devices, making healthcare more accessible.
+                            </p>
+                        </div>
+                        <ul class="project-tech">
+                            <li>Accessibility</li>
+                            <li>Healthcare Tech</li>
+                            <li>Algorithm Design</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="#" aria-label="GitHub Link"><i class="fa-brands fa-github"></i></a>
+                            <a href="#" aria-label="External Link"><i class="fa-solid fa-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-image">
+                        <img src="assets/hearright.png" alt="HearRight UI Interface">
+                    </div>
+                </div>
+
+                <!-- Featured Project 2 -->
+                <div class="project-item inverted">
+                    <div class="project-content">
+                        <p class="project-overline">Featured Project</p>
+                        <h3 class="project-title">Cervical Cancer Detection</h3>
+                        <div class="project-desc">
+                            <p>A data-driven Python model to identify cancer stages from clinical data. Utilized PCA for
+                                dimensionality reduction and automated data preprocessing pipelines to ensure high
+                                reliability.</p>
+                        </div>
+                        <ul class="project-tech">
+                            <li>Python</li>
+                            <li>Pandas</li>
+                            <li>PCA</li>
+                            <li>Machine Learning</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="#" aria-label="GitHub Link"><i class="fa-brands fa-github"></i></a>
+                            <a href="#" aria-label="External Link"><i class="fa-solid fa-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-image">
+                        <img src="assets/cervical_cancer.png" alt="Medical Diagnostics Dashboard">
+                    </div>
+                </div>
+
+                <!-- Featured Project 3 -->
+                <div class="project-item">
+                    <div class="project-content">
+                        <p class="project-overline">Featured Project</p>
+                        <h3 class="project-title">Bluetooth Nerf Turret</h3>
+                        <div class="project-desc">
+                            <p>A hardware-software integration project designing a mobile-controlled turret system.
+                                Implemented real-time control via Bluetooth using Arduino and servo motors.</p>
+                        </div>
+                        <ul class="project-tech">
+                            <li>Arduino</li>
+                            <li>Bluetooth</li>
+                            <li>C++</li>
+                            <li>Servo Motors</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="#" aria-label="GitHub Link"><i class="fa-brands fa-github"></i></a>
+                            <a href="#" aria-label="External Link"><i class="fa-solid fa-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-image">
+                        <img src="assets/turret.png" alt="Robotic Turret Schematic">
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Leadership Section (Smaller) -->
+        <section id="leadership" class="section-padding">
+            <div class="container">
+                <div class="section-header center-align">
+                    <h2 class="section-title">Leadership & Service</h2>
+                </div>
+                <div class="leadership-grid">
+                    <div class="leadership-card">
+                        <div class="icon-box"><i class="fa-solid fa-users"></i></div>
+                        <h3>Class Representative</h3>
+                        <p class="sub">Presidency University | 2022 - Present</p>
+                        <p>Bridging communication between students and faculty, ensuring academic issues are resolved
+                            effectively.</p>
+                    </div>
+                    <div class="leadership-card">
+                        <div class="icon-box"><i class="fa-solid fa-school"></i></div>
+                        <h3>School Headgirl</h3>
+                        <p class="sub">High School | 2020</p>
+                        <p>Led student council, organized events, and represented the student body in administrative
+                            decisions.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section-padding">
+            <div class="container small-container">
+                <div class="section-header center-align">
+                    <span class="section-number">04.</span>
+                    <h2 class="section-title">What's Next?</h2>
+                </div>
+
+                <h2 class="contact-title">Get In Touch</h2>
+                <p class="contact-text">
+                    I am currently looking for new opportunities and collaborations. Whether you have a question or just
+                    want to say hi, I'll try my best to get back to you!
+                </p>
+
+                <div class="contact-actions">
+                    <button id="say-hello-btn" class="btn btn-primary big-btn">Say Hello <i
+                            class="fa-solid fa-wand-magic-sparkles" style="margin-left: 8px;"></i></button>
+                    <div id="email-toast" class="toast-hidden">Email Copied! ✨</div>
+                </div>
+
+                <div class="social-links">
+                    <a href="https://github.com/chinmayi200402" target="_blank" rel="noopener noreferrer"
+                        class="social-icon" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/d-chinmayi-573474256/" target="_blank"
+                        rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn"><i
+                            class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=dchinmayi2004@gmail.com" target="_blank"
+                        rel="noopener noreferrer" class="social-icon" aria-label="Email"><i
+                            class="fa-solid fa-envelope"></i></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Designed & Built by D Chinmayi</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
